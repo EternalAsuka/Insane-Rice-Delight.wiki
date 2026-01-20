@@ -32,7 +32,7 @@ Detailed explanations can be found in their respective pages.
 New to the mod?
 * [Getting Started](Getting-Started)
 * [Knife Tiers](Knife-Tiers)
-* {Fortune Mechanics](Fortune-Mechanics)
+* [Fortune Mechanics](Fortune-Mechanics)
 
 ---
 
