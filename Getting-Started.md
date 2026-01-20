@@ -17,3 +17,19 @@ Instead, it focuses entirely on changing existing behavior related to:
 * **Knife behavior**, specifically support for the **Fortune enchantment**
 
 All changes are applied at runtime to existing ([Farmer's Delight](https://github.com/vectorwing/FarmersDelight/wiki)) systems. No new content is introduced.
+
+---
+
+## First steps
+
+# Knives
+
+Knives play a huge role in this mod.
+
+When in the process of rice panicles on the cutting board, the knife used influences the resulting output. This includes both the knives' **tier** and whether it is enchanted with **Fortune**.
+
+No new knife items are added by this mod. Existing knives are evaluated based on their material.
+
+For detailed information, see:
+- [Knife Tiers](Knife-Tiers)
+- [Fortune Mechanics](Fortune-Mechanics)
