@@ -1,5 +1,6 @@
+## [Home](Home)
+
 ### Overview
-* [Home](Home)
 * [Getting Started](Getting-Started)
 
 ### Mechanics
